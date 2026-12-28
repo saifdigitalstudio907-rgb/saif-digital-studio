@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="SAIF DIGITAL STUDIO — creative digital services for brands that want to stand out.">
+  <title>SAIF DIGITAL STUDIO | Your Vision, Our Creativity</title>
+  <style>
+    :root{--bg:#080808;--panel:#111;--gold:#d6b36a;--gold2:#f2d99b;--muted:#aaa;--white:#f7f5ef}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,8,8,.94);backdrop-filter:blur(12px);border-bottom:1px solid #28231a}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:800;letter-spacing:1.5px;font-size:17px}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:22px;font-size:13px;color:#ddd}
+    .navlinks a:hover{color:var(--gold)}
+    .menu{display:none;background:none;border:1px solid #514329;color:var(--gold);padding:8px 11px;border-radius:7px}
+    .hero{padding:92px 0 82px;background:radial-gradient(ellipse at 80% 20%,#302515 0,transparent 42%),linear-gradient(135deg,#090909,#111 60%,#090909)}
+    .eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:11px;font-weight:bold}
+    h1{font-size:clamp(42px,8vw,82px);line-height:1.04;letter-spacing:-2px;margin:18px 0}
+    h1 span,.gold{color:var(--gold)}
+    .hero p{max-width:600px;color:#c3c0b9;font-size:17px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:13px 21px;border-radius:4px;font-weight:bold;font-size:13px;letter-spacing:.4px}
+    .primary{background:var(--gold);color:#111}.primary:hover{background:var(--gold2)}
+    .secondary{border:1px solid #6e5a35;color:var(--gold)}
+    section{padding:76px 0}
+    .section-head{margin-bottom:30px}
+    .section-head h2{font-size:clamp(28px,5vw,42px);margin:8px 0}
+    .section-head p{color:var(--muted);max-width:650px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:linear-gradient(145deg,#151515,#0e0e0e);border:1px solid #29251d;padding:25px;border-radius:8px;min-height:180px}
+    .num{color:var(--gold);font-size:12px;letter-spacing:2px}
+    .card h3{margin:12px 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px}
+    .about{background:#101010;border-top:1px solid #242018;border-bottom:1px solid #242018}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+    .about p{color:#bbb;margin-top:12px}
+    .promise{border-left:2px solid var(--gold);padding:20px 24px;background:#15130f;color:#e7ddc8;font-size:19px}
+    .portfolio .card{min-height:155px;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(145deg,#211c13,#101010)}
+    .portfolio small{color:var(--gold);letter-spacing:1px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .contact{background:radial-gradient(ellipse at 50% 100%,#2c2112,transparent 60%),#101010;text-align:center}
+    .contact p{color:#bbb;max-width:570px;margin:10px auto 22px}
+    footer{padding:24px 0;border-top:1px solid #29251d;color:#888;font-size:12px}
+    footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){
+      .navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#0c0c0c;padding:18px 4%;flex-direction:column;border-bottom:1px solid #29251d}
+      .navlinks.open{display:flex}.menu{display:block}
+      .hero{padding:70px 0 65px}.grid,.steps{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}
+      section{padding:58px 0}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">SAIF <span>DIGITAL STUDIO</span></a>
+      <button class="menu" aria-label="Open menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">MENU</button>
+      <div class="navlinks">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow">Creative Digital Studio</div>
+      <h1>Make Your Brand<br><span>Stand Out.</span></h1>
+      <p>Creative designs and digital content that help businesses look professional, connect with people, and grow with confidence.</p>
+      <div class="actions"><a class="btn primary" href="#services">EXPLORE SERVICES</a><a class="btn secondary" href="#contact">START A PROJECT</a></div>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What We Do</div><h2>Our <span class="gold">Services</span></h2><p>Practical creative services for creators, small businesses, and growing brands.</p></div>
+      <div class="grid">
+        <article class="card"><div class="num">01 / BRANDING</div><h3>Logo Design</h3><p>Memorable logo concepts that give your business a clear visual identity.</p></article>
+        <article class="card"><div class="num">02 / SOCIAL MEDIA</div><h3>Social Media Posts</h3><p>Eye-catching posts designed to keep your pages polished and consistent.</p></article>
+        <article class="card"><div class="num">03 / YOUTUBE</div><h3>YouTube Thumbnails</h3><p>Clear, bold thumbnails that help your videos make a strong first impression.</p></article>
+        <article class="card"><div class="num">04 / VIDEO</div><h3>AI Video Editing</h3><p>Short-form video edits and creative AI-assisted content for digital platforms.</p></article>
+        <article class="card"><div class="num">05 / PROMOTION</div><h3>Business Advertisements</h3><p>Promotional creatives that present your products and services professionally.</p></article>
+        <article class="card"><div class="num">06 / CUSTOM</div><h3>Creative Requests</h3><p>Have a different idea? Tell us what you need and let's discuss your project.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div><div class="eyebrow">Who We Are</div><h2>Creativity with a <span class="gold">Purpose.</span></h2><p>SAIF DIGITAL STUDIO is a creative digital studio focused on helping people and businesses build a stronger online presence through thoughtful design and engaging content.</p><p>We believe good creative work should be clear, useful, and made with care.</p></div>
+      <div class="promise">“Your Vision, Our Creativity.”<br><span class="gold" style="font-size:13px">— SAIF DIGITAL STUDIO</span></div>
+    </div>
+  </section>
+  <section class="portfolio" id="portfolio">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Selected Work</div><h2>Our <span class="gold">Portfolio</span></h2><p>Our sample showcase will be updated as we complete original client and studio projects.</p></div>
+      <div class="grid">
+        <div class="card"><small>PROJECT 01</small><h3>Brand Identity Concept</h3><p>Sample project space — logo and brand design.</p></div>
+        <div class="card"><small>PROJECT 02</small><h3>Social Media Campaign</h3><p>Sample project space — social media creative.</p></div>
+        <div class="card"><small>PROJECT 03</small><h3>Video & Promotion</h3><p>Sample project space — video and advertisement.</p></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Simple Process</div><h2>How It <span class="gold">Works</span></h2></div>
+      <div class="steps">
+        <div class="card"><div class="num">STEP 01</div><h3>Tell Us Your Idea</h3><p>Share your business, goal, and the service you need.</p></div>
+        <div class="card"><div class="num">STEP 02</div><h3>We Create</h3><p>We discuss the brief and prepare a creative direction.</p></div>
+        <div class="card"><div class="num">STEP 03</div><h3>Review & Deliver</h3><p>You review the work and we finalize the agreed deliverables.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="eyebrow">Let's Work Together</div><h2>Have a project in <span class="gold">Mind?</span></h2>
+      <p>Contact SAIF DIGITAL STUDIO to discuss your next design, video, or advertising project.</p>
+      <a class="btn primary" href="mailto:saifai2028@gmail.com?subject=SAIF%20DIGITAL%20STUDIO%20Project%20Enquiry">EMAIL US</a>
+      <p style="font-size:12px;margin-top:15px">Email: saifai2028@gmail.com</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> SAIF DIGITAL STUDIO. All rights reserved.</span><span>Your Vision, Our Creativity.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+</body>
+</html>
